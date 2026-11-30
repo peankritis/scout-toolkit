@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "title": "Προσκοπική Ψηφιακή Εργαλειοθήκη",
+  "categories": [
+    {
+      "id": "scouting",
+      "name": "Προσκοπικά εργαλεία — δημόσια δοκιμή",
+      "links": [
+        {
+          "id": "link_1b0128cfd755",
+          "title": "Σ.Ε.Π.",
+          "url": "https://www.sep.org.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_42bbe690a26a",
+          "title": "e-sep",
+          "url": "https://e-sep.eu/",
+          "icon": ""
+        },
+        {
+          "id": "link_b06f57a3f360",
+          "title": "Κεντρική Διοίκηση",
+          "url": "https://www.sep.org.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_93219b0706bb",
+          "title": "pepak.gr",
+          "url": "https://pepak.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_7f0a499e0fd9",
+          "title": "myscout",
+          "url": "https://www.myscout.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_0be980c30365",
+          "title": "Εγκόλπιο",
+          "url": "https://www.scout-adventure.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_7eb45ac9a229",
+          "title": "Θησαυρός",
+          "url": "https://www.scout-treasure.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_c46e0f164902",
+          "title": "Scouts4SDGs",
+          "url": "https://scouts4sdgs.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_181bfe064194",
+          "title": "Κανονισμοί",
+          "url": "https://www.sep.org.gr/el/static/kanonismoi",
+          "icon": "https://www.sep.org.gr/favicon.ico"
+        },
+        {
+          "id": "link_528e6514276d",
+          "title": "Πρατήριο",
+          "url": "http://www.scout-shop.gr/",
+          "icon": ""
+        },
+        {
+          "id": "link_f1e82cc25310",
+          "title": "Canva",
+          "url": "https://www.canva.com/",
+          "icon": ""
+        },
+        {
+          "id": "link_6ce361e532e1",
+          "title": "Heyzine",
+          "url": "https://heyzine.com/",
+          "icon": "https://heyzine.com/assets/img/favicons/favicon.ico?v=6"
+        },
+        {
+          "id": "link_f74ccefccec3",
+          "title": "Prezi",
+          "url": "https://prezi.com/",
+          "icon": "https://assets.prezicdn.net/assets-versioned/dashboardservice-versioned/v0.1.0-103-g3243ee27d-r22613803618a1/common/img/favicon.ico?v=2"
+        },
+        {
+          "id": "link_2d2895057087",
+          "title": "Kahoot",
+          "url": "https://kahoot.com/",
+          "icon": "https://assets-cdn.kahoot.it/builder/v2/favicon.ico"
+        },
+        {
+          "id": "link_954815cdf42f",
+          "title": "Mentimeter",
+          "url": "https://www.mentimeter.com/",
+          "icon": "https://static.mentimeter.com/assets/logotype/favicon-32x32.png?v=2"
+        }
+      ]
+    }
+  ]
+}
